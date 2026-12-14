@@ -2,7 +2,7 @@
 
 I'm a final-year student at IIT Roorkee working on data and machine learning. Lately that has meant small language models trained from scratch, LLM agents, and turning messy business data into decisions someone can act on.
 
-I'm looking for Data Science, ML, AI Engineer and Analyst roles in India from May 2027.
+I'm looking for Data Science, ML, AI Engineer and Analyst roles in India from June 2027.
 
 ### Things I've built
 
