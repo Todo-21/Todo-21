@@ -11,6 +11,7 @@ I'm looking for Data Science, ML, AI Engineer and Analyst roles in India from Ju
 | [legal-lm-from-scratch](https://github.com/Todo-21/legal-lm-from-scratch) | Four legal language models (149M–203M params) pretrained from scratch on Indian legal text with a custom BPE tokenizer, then adapted to 6 downstream legal NLP tasks with full fine-tuning, LoRA/QLoRA and distillation. 0.842 BERTScore F1 on legal text continuation. |
 | [swiggy-churn](https://github.com/Todo-21/swiggy-churn) | End-to-end food-delivery analytics: SQL analysis, a Power BI dashboard, and a churn model (Random Forest, 0.91 ROC-AUC) served with Flask and Docker. |
 | [loan-default-risk](https://github.com/Todo-21/loan-default-risk) | Probability-of-default model on lending data, with the decision threshold picked on recall and the cost of missed defaults rather than accuracy. |
+| [Advanced-Fraud-Detection](https://github.com/Todo-21/Advanced-Fraud-Detection-for-Financial-Transactions-) | Fraud classification on ~6M simulated mobile-money transactions: cleaning, feature selection and a comparison of logistic regression, decision tree and KNN on a heavily imbalanced target. |
 
 **Tools:** Python, SQL, PyTorch, scikit-learn, XGBoost/LightGBM, LoRA/QLoRA, RAG, LangChain, CrewAI, FastAPI, Flask, Docker, Power BI
 
